@@ -142,7 +142,7 @@ npm unpublish @ginkoai/cli@1.0.0
 ## Support Channels
 
 - GitHub Issues: https://github.com/ginkoai/ginko/issues
-- Email: support@ginko.ai
+- Email: support@ginkoai.com
 - Documentation: https://docs.ginko.ai
 
 ---

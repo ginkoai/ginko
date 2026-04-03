@@ -331,7 +331,7 @@ ginko --help
 
 - Report issues: https://github.com/ginkoai/ginko/issues
 - Documentation: https://docs.ginko.ai
-- Email: support@ginko.ai
+- Email: support@ginkoai.com
 
 ## License
 
