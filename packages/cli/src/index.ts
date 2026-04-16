@@ -63,6 +63,7 @@ import { handoffCommand } from './commands/handoff.js';
 import { healthCommand } from './commands/health.js';
 import { charterCommand, charterExamples } from './commands/charter.js';
 import { epicStatusCommand, epicExamples } from './commands/epic/index.js';
+import { researchStatusCommand } from './commands/research/index.js';
 import { verifyCommand } from './commands/verify.js';
 import { orchestrateCommand } from './commands/orchestrate.js';
 import { dlqCommand } from './commands/dlq.js';
@@ -215,6 +216,9 @@ program
 
 // Epic command with status management (EPIC-015 Sprint 1)
 program.addCommand(epicStatusCommand());
+
+// Research command — open-ended research sessions
+program.addCommand(researchStatusCommand());
 
 program
   .command('log [description]')

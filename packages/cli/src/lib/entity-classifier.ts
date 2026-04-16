@@ -37,6 +37,7 @@ export interface ClassifiedFile {
  * - PROJECT-CHARTER → Charter
  * - *pattern*       → Pattern
  * - *gotcha*        → Gotcha
+ * - docs/research/  → Research
  * - .ginko/sessions → Session
  * - everything else → ContextModule
  */
@@ -60,6 +61,7 @@ export function classifyFile(filePath: string, content?: string): ClassifiedFile
   if (filePath.includes('PROJECT-CHARTER')) return { filePath, entityType: 'Charter' };
   if (filePath.includes('pattern')) return { filePath, entityType: 'Pattern' };
   if (filePath.includes('gotcha')) return { filePath, entityType: 'Gotcha' };
+  if (filePath.includes('/research/')) return { filePath, entityType: 'Research' };
   if (filePath.includes('/sessions/')) return { filePath, entityType: 'Session' };
   return { filePath, entityType: 'ContextModule' };
 }

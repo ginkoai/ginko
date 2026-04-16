@@ -47,7 +47,7 @@ export interface TeamCreateResponse {
 
 export interface DocumentUpload {
   id: string;
-  type: 'ADR' | 'PRD' | 'Epic' | 'Sprint' | 'Charter' | 'Pattern' | 'Gotcha' | 'Session' | 'ContextModule';
+  type: 'ADR' | 'PRD' | 'Epic' | 'Sprint' | 'Charter' | 'Pattern' | 'Gotcha' | 'Session' | 'ContextModule' | 'Research';
   title: string;
   content: string;
   filePath: string;
